@@ -9,6 +9,19 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+// Homepage route
+app.get('/', (req, res) => {
+  res.json({
+    status: 'Lockdown Security Backend Live',
+    endpoints: [
+      'POST /api/calloffs',
+      'GET /api/calloffs', 
+      'POST /api/sms-webhook',
+      'POST /api/test-sms'
+    ]
+  });
+});
+
 // =============================================================
 // CONFIGURATION
 // =============================================================
