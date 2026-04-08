@@ -17,6 +17,19 @@ Complete Node.js backend with Twilio SMS/call automation for your security opera
    npm install
    ```
 
+// Homepage route
+app.get('/', (req, res) => {
+  res.json({
+    status: 'Lockdown Security Backend Live',
+    endpoints: [
+      'POST /api/calloffs',
+      'GET /api/calloffs', 
+      'POST /api/sms-webhook',
+      'POST /api/test-sms'
+    ]
+  });
+});
+
 3. **Configure Twilio**
    - Copy `.env.example` to `.env`
    - Add your Twilio credentials:
