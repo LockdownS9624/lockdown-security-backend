@@ -1,0 +1,23 @@
+{
+  "name": "lockdown-security-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Lockdown Security operations platform with Twilio integration",
+  "main": "lockdown-backend.js",
+  "scripts": {
+    "start": "node lockdown-backend.js",
+    "dev": "nodemon lockdown-backend.js",
+    "test": "node test-sms.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "twilio": "^4.19.0",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["security", "twilio", "sms", "operations", "scheduling"],
+  "author": "Lockdown Security",
+  "license": "MIT"
+}
